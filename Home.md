@@ -7,8 +7,11 @@ To install OpenModelica on Linux Mint, you initially perform an install for Ubun
 This is a list of mappings of the Linux Mint code name to the Ubuntu code name (to be used in later steps):
 
 Linux Mint 17.3 (Rosa) = Ubuntu 14.04 (Trusty): rosa = trusty
+
 Linux Mint 18 (Sarah) = Ubuntu 16.04 (Xenial): sarah = xenial
+
 Linux Mint 19 (Tara) = Ubuntu 18.04 (Bionic): tara = bionic
+
 Click Here for a full list of Linux Mint History and the mappings with Ubuntu.
 
 Step
