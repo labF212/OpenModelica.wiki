@@ -57,4 +57,7 @@ https://www.modelica.org/libraries
 Exemplos: 
 
 Modelica-Arduino --> fazer download, descomprimir e depois no programa importar livraria
+
+Livros: GITHUB
 https://github.com/tbeu/PraxisSimulationstechnik
+https://github.com/christiankral/HanserModelica/tree/master/HanserModelica
