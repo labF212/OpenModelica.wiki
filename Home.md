@@ -49,3 +49,12 @@ sudo apt-get update
 sudo apt-get install openmodelica
 
 sudo apt-get install omlib-.* # Installs optional Modelica libraries (most have not been tested with OpenModelica)
+
+#Libraries
+
+https://www.modelica.org/libraries
+
+Exemplos: 
+
+Modelica-Arduino --> fazer download, descomprimir e depois no programa importar livraria
+https://github.com/tbeu/PraxisSimulationstechnik
